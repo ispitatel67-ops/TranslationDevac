@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "translationdevac",
+  "version": "${version}",
+  "name": "TranslationDevac",
+  "description": "Перевод голоса в реальном времени для Simple Voice Chat",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.devac.translation.TranslationDevacClient"],
+    "voicechat": ["com.devac.translation.voice.TranslationVoicechatPlugin"]
+  },
+  "mixins": ["translationdevac.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}
